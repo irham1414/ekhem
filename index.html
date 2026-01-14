@@ -1,0 +1,454 @@
+<!DOCTYPE html> 
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Nabilla Tri Widiya Saputri ❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #ff4d6d;
+            --secondary: #ff8fa3;
+            --bg-dark: #0f172a;
+            --glass: rgba(255, 255, 255, 0.1);
+            --text: #ffffff;
+            --card-bg: rgba(255, 255, 255, 0.1);
+        }
+
+        /* PERBAIKAN TEMA VALENTINE: Lebih Elegan & Premium */
+        .valentine-mode {
+            --primary: #ff0040;
+            --secondary: #ff758f;
+            --bg-dark: #2d000a;
+            --glass: rgba(255, 0, 64, 0.15);
+            --card-bg: rgba(74, 4, 20, 0.6);
+            background: radial-gradient(circle at center, #800f2f 0%, #2d000a 100%) !important;
+        }
+
+        .valentine-mode .card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 77, 109, 0.3);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        .valentine-mode .glow {
+            background: #ff0040;
+            opacity: 0.4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            transition: all 1s ease;
+        }
+
+        .glow {
+            position: fixed;
+            width: 300px; height: 300px;
+            background: var(--primary);
+            filter: blur(150px);
+            opacity: 0.2;
+            z-index: -1;
+            border-radius: 50%;
+            transition: all 1s ease;
+        }
+
+        @keyframes pulse-heart {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 77, 109, 0.4); }
+            70% { transform: scale(1.02); box-shadow: 0 0 0 15px rgba(255, 77, 109, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 77, 109, 0); }
+        }
+
+        .card-pulse { animation: pulse-heart 2s infinite; }
+
+        header { text-align: center; padding: 100px 20px 50px; }
+        header h1 { font-family: 'Playfair Display', serif; font-size: 2.8rem; margin-bottom: 10px; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+        header p { font-weight: 300; opacity: 0.8; letter-spacing: 1px; }
+
+        #quotes-text {
+            font-style: italic; font-size: 0.9rem;
+            color: var(--secondary); margin-top: 10px;
+            min-height: 20px; transition: opacity 0.5s;
+        }
+
+        .love-meter {
+            max-width: 300px; margin: 20px auto;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px; height: 10px; overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        #love-fill {
+            height: 100%; width: 0%;
+            background: linear-gradient(to right, var(--secondary), var(--primary));
+            transition: width 0.5s ease;
+        }
+
+        section { max-width: 800px; margin: auto; padding: 20px; }
+        footer { text-align: center; padding: 50px; font-size: 0.8rem; opacity: 0.6; }
+
+        .card {
+            background: var(--glass);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px; padding: 30px; margin-bottom: 30px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            transition: all 0.5s ease;
+        }
+        .card:hover { transform: translateY(-5px); border-color: var(--primary); }
+        .card h2 { font-family: 'Playfair Display', serif; margin-bottom: 20px; color: var(--secondary); }
+
+        .countdown { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+        .count-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px; border-radius: 15px; min-width: 80px; text-align: center;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .count-box h3 { font-size: 1.5rem; color: var(--primary); }
+        .count-box span { font-size: 0.7rem; text-transform: uppercase; }
+
+        .btn-group { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+        button {
+            border: none; padding: 12px 25px; border-radius: 30px;
+            background: var(--primary); color: white; font-weight: 600;
+            cursor: pointer; transition: 0.3s; box-shadow: 0 10px 20px rgba(255, 77, 109, 0.3);
+        }
+        button:hover { transform: scale(1.05); filter: brightness(1.1); }
+
+        .star { position: fixed; background: white; border-radius: 50%; pointer-events: none; animation: shine infinite alternate; }
+        @keyframes shine { from { opacity: 0.3; } to { opacity: 1; } }
+        
+        .balloon { position: fixed; bottom: -50px; pointer-events: none; animation: floatUp linear forwards; }
+        @keyframes floatUp { to { transform: translateY(-110vh) translateX(50px); opacity: 0; } }
+
+        .sparkle { position: fixed; width: 6px; height: 6px; background: var(--secondary); border-radius: 50%; pointer-events: none; z-index: 9999; }
+
+        .overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.85);
+            display: none; align-items: center; justify-content: center; z-index: 1000;
+            backdrop-filter: blur(10px); padding: 20px;
+        }
+        .modal-content {
+            background: #1e293b; padding: 30px; border-radius: 25px;
+            max-width: 500px; width: 100%; text-align: center; position: relative;
+            border: 1px solid var(--glass);
+        }
+        
+        #currFoto { 
+            width: 100%; max-height: 400px; border-radius: 15px; 
+            margin-bottom: 20px; object-fit: contain; background: #000;
+            transition: transform 0.5s ease;
+        }
+        #currFoto:hover { transform: scale(1.02); }
+        
+        #typingText { white-space: pre-wrap; line-height: 1.8; font-style: italic; font-size: 1.1rem; text-align: center; padding: 10px; word-spacing: 3px; }
+
+        .heart { position: fixed; top: -10px; animation: fall linear infinite; pointer-events: none; z-index: 1; opacity: 0.6; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity: 0; } }
+
+        #tapOverlay { position: fixed; inset: 0; background: var(--bg-dark); display: flex; align-items: center; justify-content: center; z-index: 9999; }
+
+        .love-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .love-table td { padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+        .love-table td:first-child { color: var(--secondary); font-weight: 600; }
+
+        .timeline { border-left: 2px solid var(--primary); padding-left: 20px; text-align: left; transition: all 1s ease;}
+        .moment { margin-bottom: 20px; position: relative; }
+        .moment::before {
+            content: ''; position: absolute; left: -27px; top: 5px;
+            width: 12px; height: 12px; background: var(--primary); border-radius: 50%;
+            transition: all 1s ease;
+        }
+    </style>
+</head>
+<body id="body">
+
+<div id="tapOverlay" onclick="startApp()">
+    <button style="font-size: 1.2rem;">Sentuh untuk Nabilla ❤️</button>
+</div>
+
+<div class="glow" style="top: 10%; left: 10%;"></div>
+<div class="glow" style="bottom: 10%; right: 10%;"></div>
+
+<audio id="music" loop>
+    <source src="ssstik.io_1767450330446.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" id="musicToggle" style="position: fixed; bottom: 20px; right: 20px; z-index: 2000; width: 45px; height: 45px; border-radius: 50%; background: var(--primary); border:none; color: white; cursor:pointer;" onclick="toggleMusic()">🎵</button>
+
+<button id="themeBtn" onclick="toggleValentine()" style="position: fixed; top: 20px; right: 20px; z-index: 2000; padding: 8px 15px; border-radius: 20px; font-size: 0.7rem;">Ganti Tema 🌙</button>
+
+<header>
+    <h1 id="namaPacar">Nabilla Tri Widiya Saputri</h1>
+    <p id="typed-header">Setiap detik adalah rindu, setiap waktu adalah kamu.</p>
+    <div id="quotes-text"></div>
+    <div class="love-meter"><div id="love-fill"></div></div>
+    <span style="font-size: 0.7rem; opacity: 0.7;">Cintaku padamu: <span id="percent">0</span>%</span>
+</header>
+
+<section>
+    <div class="card card-pulse"> 
+        <h2>Waktu Kita Bersama</h2>
+        <div class="countdown">
+            <div class="count-box"><h3 id="days">0</h3><span>Hari</span></div>
+            <div class="count-box"><h3 id="hours">0</h3><span>Jam</span></div>
+            <div class="count-box"><h3 id="mins">0</h3><span>Menit</span></div>
+            <div class="count-box"><h3 id="secs">0</h3><span>Detik</span></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Momen Indah</h2>
+        <div class="timeline" id="timelineContent"></div>
+    </div>
+
+    <div class="card">
+        <h2>Alasan Aku Bertahan</h2>
+        <table class="love-table" id="loveTable"></table>
+    </div>
+
+    <div class="btn-group">
+        <button onclick="openModal('foto')">📸 Galeri Kenangan</button>
+        <button onclick="openModal('pesan')">💌 Pesan Rahasia</button>
+        <button onclick="openModal('janji')">💍 Janji Hatiku</button>
+        <button onclick="sendHug(event)" style="background: var(--secondary);">💖 Kirim Peluk</button>
+    </div>
+</section>
+
+<footer>Dibuat dengan seluruh cinta untuk Nabilla ❤️</footer>
+
+<div class="overlay" id="mainOverlay" onclick="closeOverlayViaOverlay(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <div id="fotoSection" style="display: none;">
+            <img id="currFoto" src="" alt="Kenangan">
+            <h3 id="fotoTitle" style="color: var(--secondary); margin-bottom: 10px;"></h3>
+            <p id="fotoDesc" style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 20px;"></p>
+            <div style="display: flex; justify-content: space-between;">
+                <button onclick="changeFoto(-1)">◀</button>
+                <button onclick="closeOverlay()">Tutup</button>
+                <button onclick="changeFoto(1)">▶</button>
+            </div>
+        </div>
+        <div id="textSection" style="display: none;">
+            <h2 id="modalTitle" style="color: var(--secondary); margin-bottom: 20px;"></h2>
+            <p id="typingText"></p>
+            <button onclick="closeOverlay()" style="margin-top: 30px;">Tutup</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    const data = {
+        nama: "Nabilla Tri Widiya Saputri 🤍",
+        tglJadian: "2024-10-02T00:00:00",
+        momen: [
+            { tgl: "Oktober 2024", hal: "Awal kita memulai cerita ini." },
+            { tgl: "Setiap Hari", hal: "LDR yang menguatkan kepercayaan kita." },
+            { tgl: "Masa Depan", hal: "Menua bersama di bawah atap yang sama." }
+        ],
+        tabel: [
+            ["Kesabaran", "Kamu selalu tenang menghadapi ego-ku."],
+            ["Ketulusan", "Menerima aku apa adanya tanpa tapi."],
+            ["Senyuman", "Obat paling ampuh untuk hariku yang lelah."]
+        ],
+        kenangan: [
+            { img: "foto1.jpeg", title: "Pertemuan Kita", desc: "Momen yang takkan pernah kulupakan." },
+            { img: "foto2.jpeg", title: "Tawa Bersama", desc: "Kebahagiaan sederhanaku adalah melihatmu tersenyum." },
+            { img: "foto4.jpeg", title: "Kenangan Manis", desc: "Setiap detik bersamamu sangatlah berharga." }
+        ],
+        pesan: "Nabilla sayang... \n\n Terima kasih sudah bertahan sampai detik ini. Aku tahu LDR itu berat, tapi bersamamu, semuanya terasa layak untuk diperjuangkan. \n\n Aku mencintaimu lebih dari kata-kata yang bisa kutulis di sini. ❤️",
+        janji: "Aku berjanji... \n\n 1. Akan selalu setia menjagamu. \n 2. Menjadi bahu terbaik untukmu bersandar. \n 3. Membangun masa depan bersamamu. \n\n I Love You, Nabilla Tri Widiya Saputri. 💍",
+        quotes: [
+            "Jarak adalah ujian cinta, dan kita lulus bersamanya.",
+            "Kamu adalah rumah tempat hatiku pulang.",
+            "Aku mencintaimu lebih dari kemarin.",
+            "Setiap notifikasi darimu adalah alasanku tersenyum.",
+            "Semesta menyayangimu, begitupun aku."
+        ]
+    };
+
+    document.addEventListener('mousemove', function(e) {
+        if (Math.random() < 0.1) {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.left = e.pageX + 'px';
+            sparkle.style.top = e.pageY + 'px';
+            document.body.appendChild(sparkle);
+            sparkle.animate([
+                { transform: 'scale(1) translate(0,0)', opacity: 1 },
+                { transform: `scale(0) translate(${(Math.random()-0.5)*20}px, 20px)`, opacity: 0 }
+            ], 1000).onfinish = () => sparkle.remove();
+        }
+    });
+
+    let lovePct = 0;
+    function updateLoveMeter() {
+        if(lovePct < 100) {
+            lovePct += 0.5;
+            document.getElementById('love-fill').style.width = lovePct + '%';
+            document.getElementById('percent').innerText = Math.floor(lovePct);
+        } else {
+            document.getElementById('percent').innerText = "∞"; 
+        }
+    }
+
+    function toggleValentine() {
+        const body = document.getElementById('body');
+        const themeBtn = document.getElementById('themeBtn');
+        body.classList.toggle('valentine-mode');
+        
+        if(body.classList.contains('valentine-mode')) {
+            themeBtn.innerText = "Ganti Tema 🌙";
+            themeBtn.style.background = "white";
+            themeBtn.style.color = "#ff0040";
+        } else {
+            themeBtn.innerText = "Ganti Tema 🌙";
+            themeBtn.style.background = "";
+            themeBtn.style.color = "";
+        }
+    }
+
+    function createBalloon() {
+        const b = document.createElement('div');
+        b.className = 'balloon';
+        b.innerHTML = ['🎈','🎈','💖','💕'][Math.floor(Math.random()*4)];
+        b.style.left = Math.random() * 100 + "vw";
+        b.style.fontSize = Math.random() * 20 + 20 + "px";
+        b.style.animationDuration = Math.random() * 5 + 5 + "s";
+        document.body.appendChild(b);
+        setTimeout(() => b.remove(), 10000);
+    }
+
+    function createStar() {
+        const s = document.createElement('div');
+        s.className = 'star';
+        const size = Math.random() * 3 + "px";
+        s.style.width = size; s.style.height = size;
+        s.style.left = Math.random() * 100 + "vw";
+        s.style.top = Math.random() * 100 + "vh";
+        s.style.animationDuration = Math.random() * 2 + 1 + "s";
+        document.body.appendChild(s);
+    }
+
+    let quoteIndex = 0;
+    function rotateQuote() {
+        const qEl = document.getElementById('quotes-text');
+        if (!qEl) return;
+        qEl.style.opacity = 0;
+        setTimeout(() => {
+            qEl.innerText = data.quotes[quoteIndex];
+            qEl.style.opacity = 1;
+            quoteIndex = (quoteIndex + 1) % data.quotes.length;
+        }, 500);
+    }
+
+    function sendHug(e) {
+        for(let i=0; i<20; i++) {
+            setTimeout(() => {
+                const heart = document.createElement('div');
+                heart.style.position = 'fixed';
+                heart.style.zIndex = '5000';
+                heart.innerHTML = ['❤️','💖','💕','💗','🌸'][Math.floor(Math.random() * 5)];
+                heart.style.left = (Math.random() * 100) + 'vw';
+                heart.style.top = (Math.random() * 100) + 'vh';
+                heart.style.fontSize = (Math.random() * 30 + 20) + 'px';
+                heart.animate([{transform: 'scale(0)'}, {transform: 'scale(2) translateY(-100px)', opacity: 0}], {duration: 1000, fill: 'forwards'});
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 1000);
+            }, i * 50);
+        }
+    }
+
+    function toggleMusic() {
+        const music = document.getElementById('music');
+        const btn = document.getElementById('musicToggle');
+        if (music.paused) { music.play(); btn.innerText = '🎵'; } 
+        else { music.pause(); btn.innerText = '🔇'; }
+    }
+
+    document.getElementById('namaPacar').innerText = data.nama;
+    const timeline = document.getElementById('timelineContent');
+    data.momen.forEach(m => { timeline.innerHTML += `<div class="moment"><strong>${m.tgl}</strong><p>${m.hal}</p></div>`; });
+    const table = document.getElementById('loveTable');
+    data.tabel.forEach(row => { table.innerHTML += `<tr><td>${row[0]}</td><td>${row[1]}</td></tr>`; });
+
+    function updateTimer() {
+        const diff = new Date() - new Date(data.tglJadian);
+        document.getElementById('days').innerText = Math.floor(diff / 86400000);
+        document.getElementById('hours').innerText = Math.floor(diff / 3600000) % 24;
+        document.getElementById('mins').innerText = Math.floor(diff / 60000) % 60;
+        document.getElementById('secs').innerText = Math.floor(diff / 1000) % 60;
+    }
+
+    let fotoIndex = 0;
+    let typingInterval;
+    function openModal(type) {
+        const overlay = document.getElementById('mainOverlay');
+        const fotoSec = document.getElementById('fotoSection');
+        const textSec = document.getElementById('textSection');
+        overlay.style.display = 'flex';
+        fotoSec.style.display = 'none'; textSec.style.display = 'none';
+        clearInterval(typingInterval);
+        if(type === 'foto') { fotoSec.style.display = 'block'; updateFoto(); } 
+        else {
+            textSec.style.display = 'block';
+            const title = type === 'pesan' ? "Pesan Rahasia 💌" : "Janji Suci 💍";
+            const msg = type === 'pesan' ? data.pesan : data.janji;
+            document.getElementById('modalTitle').innerText = title;
+            typeWriter(msg);
+        }
+    }
+
+    function typeWriter(text) {
+        const el = document.getElementById('typingText');
+        el.innerText = "";
+        let i = 0;
+        typingInterval = setInterval(() => {
+            el.innerText += text[i]; i++;
+            if(i >= text.length) clearInterval(typingInterval);
+        }, 50);
+    }
+
+    function updateFoto() {
+        const f = data.kenangan[fotoIndex];
+        document.getElementById('currFoto').src = f.img;
+        document.getElementById('fotoTitle').innerText = f.title;
+        document.getElementById('fotoDesc').innerText = f.desc;
+    }
+
+    function changeFoto(n) { fotoIndex = (fotoIndex + n + data.kenangan.length) % data.kenangan.length; updateFoto(); }
+    function closeOverlay() { document.getElementById('mainOverlay').style.display = 'none'; clearInterval(typingInterval); }
+    function closeOverlayViaOverlay(e) { if (e.target === document.getElementById('mainOverlay')) closeOverlay(); }
+
+    function createHeart() {
+        const h = document.createElement('div');
+        h.className = 'heart'; h.innerHTML = '❤️';
+        h.style.left = Math.random() * 100 + "vw";
+        h.style.fontSize = Math.random() * 20 + 10 + "px";
+        h.style.animationDuration = Math.random() * 3 + 3 + "s";
+        document.body.appendChild(h);
+        setTimeout(() => h.remove(), 6000);
+    }
+
+    function startApp() {
+        document.getElementById('tapOverlay').style.display = 'none';
+        document.getElementById('music').play();
+        updateTimer();
+        setInterval(updateTimer, 1000);
+        setInterval(rotateQuote, 4000);
+        setInterval(createHeart, 400);
+        setInterval(createBalloon, 3000);
+        setInterval(updateLoveMeter, 1000);
+        for(let i=0; i<50; i++) createStar();
+        rotateQuote(); 
+        sendHug(); 
+    }
+</script>
+</body>
+</html>
