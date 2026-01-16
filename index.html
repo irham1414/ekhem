@@ -17,7 +17,6 @@
             --card-bg: rgba(255, 255, 255, 0.1);
         }
 
-        /* PERBAIKAN TEMA VALENTINE: Lebih Elegan & Premium */
         .valentine-mode {
             --primary: #ff0040;
             --secondary: #ff758f;
@@ -177,7 +176,7 @@
 <div class="glow" style="bottom: 10%; right: 10%;"></div>
 
 <audio id="music" loop>
-    <source src="ssstik.io_1767450330446.mp3" type="audio/mpeg">
+    <source src="assets/ssstik.io_1767450330446.mp3" type="audio/mpeg">
 </audio>
 
 <button class="music-btn" id="musicToggle" style="position: fixed; bottom: 20px; right: 20px; z-index: 2000; width: 45px; height: 45px; border-radius: 50%; background: var(--primary); border:none; color: white; cursor:pointer;" onclick="toggleMusic()">🎵</button>
@@ -257,10 +256,11 @@
             ["Ketulusan", "Menerima aku apa adanya tanpa tapi."],
             ["Senyuman", "Obat paling ampuh untuk hariku yang lelah."]
         ],
+        // PERBAIKAN DI SINI: Menambahkan folder 'assets/' di depan nama file foto
         kenangan: [
-            { img: "foto1.jpeg", title: "Pertemuan Kita", desc: "Momen yang takkan pernah kulupakan." },
-            { img: "foto2.jpeg", title: "Tawa Bersama", desc: "Kebahagiaan sederhanaku adalah melihatmu tersenyum." },
-            { img: "foto4.jpeg", title: "Kenangan Manis", desc: "Setiap detik bersamamu sangatlah berharga." }
+            { img: "assets/foto1.jpeg", title: "Pertemuan Kita", desc: "Momen yang takkan pernah kulupakan." },
+            { img: "assets/foto2.jpeg", title: "Tawa Bersama", desc: "Kebahagiaan sederhanaku adalah melihatmu tersenyum." },
+            { img: "assets/foto4.jpeg", title: "Kenangan Manis", desc: "Setiap detik bersamamu sangatlah berharga." }
         ],
         pesan: "Nabilla sayang... \n\n Terima kasih sudah bertahan sampai detik ini. Aku tahu LDR itu berat, tapi bersamamu, semuanya terasa layak untuk diperjuangkan. \n\n Aku mencintaimu lebih dari kata-kata yang bisa kutulis di sini. ❤️",
         janji: "Aku berjanji... \n\n 1. Akan selalu setia menjagamu. \n 2. Menjadi bahu terbaik untukmu bersandar. \n 3. Membangun masa depan bersamamu. \n\n I Love You, Nabilla Tri Widiya Saputri. 💍",
@@ -273,6 +273,7 @@
         ]
     };
 
+    // --- Fungsi-fungsi lainnya tetap sama ---
     document.addEventListener('mousemove', function(e) {
         if (Math.random() < 0.1) {
             const sparkle = document.createElement('div');
